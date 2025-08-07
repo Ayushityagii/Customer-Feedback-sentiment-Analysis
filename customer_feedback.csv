@@ -1,0 +1,31 @@
+Review ID,Date,Customer Name,Product,Category,Rating,Feedback Sentiment
+R001,2024-05-03,Priya Singh,Charger,Accessories,1,Negative
+R002,2024-01-25,Aman Gupta,Headphones,Accessories,4,Positive
+R003,2024-04-16,Deepa Joshi,Charger,Accessories,3,Neutral
+R004,2024-08-15,Kajal Bhatia,Charger,Accessories,4,Positive
+R005,2024-07-16,Neha Jain,Mobile Phone,Electronics,2,Negative
+R006,2024-02-03,Rahul Mehta,Headphones,Accessories,1,Negative
+R007,2024-01-16,Deepa Joshi,Charger,Accessories,4,Positive
+R008,2024-04-29,Riya Verma,Mobile Phone,Electronics,5,Positive
+R009,2024-08-27,Ankit Sharma,Laptop,Electronics,2,Negative
+R010,2024-01-26,Ankit Sharma,Charger,Accessories,1,Negative
+R011,2024-06-20,Ankit Sharma,Headphones,Accessories,5,Positive
+R012,2024-01-26,Aman Gupta,Headphones,Accessories,4,Positive
+R013,2024-04-24,Ankit Sharma,Charger,Accessories,4,Positive
+R014,2024-05-17,Suresh Yadav,Headphones,Accessories,4,Positive
+R015,2024-02-24,Kajal Bhatia,Mobile Phone,Electronics,4,Positive
+R016,2024-04-19,Ankit Sharma,Headphones,Accessories,1,Negative
+R017,2024-04-17,Riya Verma,Headphones,Accessories,3,Neutral
+R018,2024-01-03,Priya Singh,Tablet,Electronics,4,Positive
+R019,2024-01-15,Neha Jain,Headphones,Accessories,2,Negative
+R020,2024-08-19,Riya Verma,Mobile Phone,Electronics,4,Positive
+R021,2024-03-11,Kajal Bhatia,Tablet,Electronics,3,Neutral
+R022,2024-01-07,Rahul Mehta,Headphones,Accessories,5,Positive
+R023,2024-07-01,Ankit Sharma,Charger,Accessories,2,Negative
+R024,2024-03-24,Ankit Sharma,Charger,Accessories,1,Negative
+R025,2024-08-21,Priya Singh,Charger,Accessories,3,Neutral
+R026,2024-07-16,Vikram Rana,Headphones,Accessories,2,Negative
+R027,2024-08-05,Aman Gupta,Headphones,Accessories,4,Positive
+R028,2024-02-04,Kajal Bhatia,Mobile Phone,Electronics,3,Neutral
+R029,2024-06-30,Suresh Yadav,Mobile Phone,Electronics,3,Neutral
+R030,2024-05-26,Suresh Yadav,Headphones,Accessories,1,Negative
